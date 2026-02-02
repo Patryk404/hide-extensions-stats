@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Hide Assignment Extensions",
+  "version": "1.0",
+  "description": "Hides the 'Assignment extensions used' stat from the course dashboard.",
+  "content_scripts": [
+    {
+      "matches": ["https://forum.minerva.edu/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
